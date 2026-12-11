@@ -129,7 +129,7 @@ codyssey-portfolio/
 
 ## 10. 배포 URL
 
-GitHub Pages 배포 후 업데이트 예정
+https://github.com/hjooshin/codyssey-portfolio
 
 ## 11. 학습 회고
 
