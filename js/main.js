@@ -569,6 +569,7 @@ if (status === "success") {
 };
 
 
+
 // GitHub 데이터 요청 함수
 
 const fetchProjects = async () => {
@@ -579,7 +580,6 @@ const fetchProjects = async () => {
 
     renderProjects();
 
-    // 최대 10초 동안 응답 대기
     const controller = new AbortController();
 
     const timeoutId = setTimeout(() => {
@@ -666,32 +666,12 @@ const fetchProjects = async () => {
 
 };
 
-        // JSON 데이터 변환
-       const data = await response.json();
+// 페이지가 열리면 GitHub 프로젝트 불러오기
+fetchProjects();
 
-        // 프로젝트 데이터 저장
-        projectState.repos = data;
+console.log("GitHub API 연결 코드 실행!");
 
-        // 성공 또는 빈 상태 변경
-        projectState.status =
-            data.length === 0 ? "empty" : "success";
-
-    } catch (error) {
-
-        // 에러 상태 변경
-        projectState.status = "error";
-        projectState.error = error.message;
-        projectState.repos = [];
-
-        console.error(error);
-
-    }
-
-    // 변경된 상태에 따라 화면 업데이트
-    renderProjects();
-
-};
-
+  
 
 // 페이지가 열리면 GitHub 프로젝트 불러오기
 fetchProjects();

@@ -1,262 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>신향주 | Portfolio</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="신향주 — IT 컨설팅, AI 교육, 문화예술 해설, 퍼실리테이션 포트폴리오">
+<title>신향주 | INSPIRE LAB.</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
 </head>
-
 <body>
-
-    <!-- 1. 헤더 및 네비게이션 -->
-    <header id="header">
-        <nav class="navbar">
-
-            <a href="#hero" class="logo">INSPIRE LAB.</a>
-
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <button id="theme-toggle"
-                    type="button"
-                    aria-label="테마 전환">
-                🌙
-            </button>
-
-            <button id="hamburger"
-                    type="button"
-                    aria-label="메뉴 열기"
-                    aria-controls="nav-menu"
-                    aria-expanded="false">
-                ☰
-            </button>
-
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- 2. Hero 섹션 -->
-        <section id="hero" class="hero">
-
-            <p>Hello, I'm Hyangjoo Shin.</p>
-
-            <h1>기술과 사람, 예술을 연결하는 기획자</h1>
-
-            <p>
-                새로운 기술을 배우고,
-                사람의 경험을 이해하며,
-                더 나은 일상을 기획합니다.
-            </p>
-
-            <a href="#projects" class="btn">
-                View Projects
-            </a>
-
-            <a href="#contact" class="btn">
-                Contact Me
-            </a>
-
-        </section>
-
-        <!-- 3. About 섹션 -->
-        <section id="about" class="section">
-
-            <h2>About Me</h2>
-
-            <div class="about-content">
-
-                <img src="images/profile.png"
-                    
-                <img src="images/profile.png"
-                alt="신향주의 프로필 사진"
-                class="profile-img"
-                width="200"
-                height="240"
-                loading="lazy"
-                decoding="async">
-
-
-                <div>
-                    <h3>안녕하세요, 신향주입니다.</h3>
-
-                    <p>
-                        IT 기획 및 컨설팅 경험을 바탕으로
-                        기술과 사람을 연결하는 일을 해왔습니다.
-                    </p>
-
-                    <p>
-                        현재는 도슨트, 퍼실리테이터,
-                        전문면접관으로 활동하며
-                        문화예술과 교육 분야로 경험을
-                        확장하고 있습니다.
-                    </p>
-
-                    <p>
-                        코디세이에서 AI와 소프트웨어를 배우며
-                        새로운 가능성에 도전하고 있습니다.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- 4. Skills 섹션 -->
-        <section id="skills" class="section">
-
-            <h2>Skills</h2>
-
-            <h3>Development & Learning</h3>
-
-            <ul class="skills-list">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Python</li>
-                <li>Git & GitHub</li>
-            </ul>
-
-            <h3>Professional Experience</h3>
-
-            <ul class="skills-list">
-                <li>IT Consulting</li>
-                <li>Service Planning</li>
-                <li>Facilitation</li>
-                <li>Art Education</li>
-                <li>AI Literacy</li>
-            </ul>
-
-        </section>
-
-        <!-- 5. Projects 섹션 -->
-        <section id="projects" class="section">
-
-            <h2>Projects</h2>
-
-            <p>
-                배우고 도전하며 만들어 온 프로젝트입니다.
-            </p>
-
-            
-<div id="project-filters"
-     class="project-filters"
-     role="group"
-     aria-label="프로젝트 언어 필터">
-</div>
-
-            <div id="project-status" role="status"></div>
-
-            <div id="project-list" class="project-grid">
-
-                <article class="project-card">
-                    <h3>Art Quiz</h3>
-                    <p>Python을 활용한 미술 퀴즈</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Mini NPU Simulator</h3>
-                    <p>NPU 연산 원리 학습 프로젝트</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>My Portfolio</h3>
-                    <p>HTML, CSS, JavaScript 웹사이트</p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- 6. Contact 섹션 -->
-        <section id="contact" class="section">
-
-            <h2>Contact</h2>
-
-            <p>새로운 배움과 협업을 언제나 환영합니다.</p>
-
-            <form id="contact-form" novalidate>
-
-                <div class="form-group">
-                    <label for="name">이름</label>
-                    <input type="text"
-                           id="name"
-                           name="name"
-                           placeholder="이름을 입력하세요"
-                           required>
-                    
-                    <p class="error-message"
-                    id="name-error"
-                    aria-live="polite"></p>
-
-                </div>
-
-                <div class="form-group">
-                    <label for="email">이메일</label>
-                    <input type="email"
-                           id="email"
-                           name="email"
-                           placeholder="example@email.com"
-                           required>
-
-                    <p class="error-message"
-                     id="email-error"
-                     aria-live="polite"></p>
-
-                </div>
-
-                <div class="form-group">
-                    <label for="message">메시지</label>
-                    <textarea id="message"
-                              name="message"
-                              rows="5"
-                              placeholder="메시지를 입력하세요"
-                              required></textarea>
-
-                    <p class="error-message"
-                    id="message-error"
-                    aria-live="polite"></p>
-
-                </div>
-
-                <button type="submit" class="btn">
-                    Send Message
-                </button>
-
-                <p id="form-status" role="status"></p>
-
-            </form>
-
-        </section>
-
-    </main>
-
-    <!-- 7. Footer -->
-    <footer>
-        <p>&copy; 2026 Hyangjoo Shin. All rights reserved.</p>
-
-        <a href="https://github.com/hjooshin"
-           target="_blank"
-           rel="noopener noreferrer">
-            GitHub
-        </a>
-    </footer>
-
-    <!-- 맨 위로 이동하는 버튼 -->
-    <button id="scroll-top"
-            type="button"
-            aria-label="맨 위로 이동">
-        ↑
-    </button>
-
-</body>
-</html>
+<header id="header">
+<nav class="navbar" aria-label="주 메뉴">
+<a href="#hero" class="logo">INSPIRE LAB<span>.</span></a>
+<ul class="nav-menu" id="nav-menu">
+<li><a href="#hero">Home</a></li><li><a href="#about">About</a></li><li><a href="#career">Career</a></li><li><a href="#skills">Skills</a></li><li><a href="#certificates">Credentials</a></li><li><a href="#activities">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<button id="theme-toggle" type="button" aria-label="테마 전환">🌙</button>
+<button id="hamburger" type="button" aria-label="메뉴 열기" aria-controls="nav-menu" aria-expanded="false">☰</button>
+</nav>
+</header>
+<main>
+<section id="hero" class="hero" aria-labelledby="hero-title">
+<p class="eyebrow">HYANGJOO SHIN · PORTFOLIO</p>
+<h1 id="hero-title">기술과 사람,<br>배움과 예술을 연결합니다.</h1>
+<p class="hero-intro">IT 컨설팅 경험을 바탕으로 사람의 성장과 새로운 배움의 경험을 기획합니다.</p>
+<p class="hero-roles">IT Consulting · AI Education · Art &amp; Culture · Facilitation</p>
+<div class="hero-actions"><a href="#activities" class="btn">View My Work</a><a href="#contact" class="btn btn-outline">Contact Me</a></div>
+</section>
+<section id="about" class="section" aria-labelledby="about-title">
+<p class="eyebrow">01 / PROFILE</p><h2 id="about-title">About Me</h2>
+<div class="about-content"><img src="images/profile.png" alt="신향주 프로필 사진" class="profile-img" width="240" height="280" loading="lazy" decoding="async">
+<div><h3>신향주 <span class="muted">Hyangjoo Shin</span></h3><p>2008년부터 2023년까지 IT 컨설팅, 프로젝트 관리 및 마케팅 분야에서 경험을 쌓았습니다. 이후 전문면접관, 교육 강사, 도슨트로 활동 영역을 확장하며 기술과 인문학, 문화예술을 연결하는 교육에 관심을 두고 있습니다.</p><p>사람의 경험을 이해하고 어려운 것을 쉽게 전달하며 배움이 일상의 변화로 이어지도록 돕고자 합니다.</p><a class="text-link" href="https://blog.naver.com/lemon_kkachi" target="_blank" rel="noopener noreferrer"> 블로그 </a></div></div>
+</section>
+<section id="career" class="section" aria-labelledby="career-title">
+<p class="eyebrow">02 / EXPERIENCE</p><h2 id="career-title">Career &amp; Education</h2>
+<div class="two-col"><div><h3>주요 경력</h3><ol class="timeline"><li><time>2024–2025</time><h4>사람인 · 전문면접관</h4><p>공공기관 면접 및 서류 평가</p></li><li><time>2008–2023</time><h4>IT 컨설턴트</h4><p>한국IBM, 현대카드, 유한킴벌리, 한국국토정보공사, 나아바코리아 관련 경력</p><p>프로젝트 관리 및 마케팅</p></li></ol></div>
+<div><h3>학력</h3><ol class="timeline"><li><time>2008</time><h4>한양대학교 (서울)</h4><p>정보기술경영 학사</p></li><li><time>2007</time><h4>El Camino College (미국)</h4><p>어학연수</p></li></ol><div class="award"><p class="eyebrow">AWARD · 2010</p><h4>Employee of the Year</h4><p>한국IBM 올해의 직원상</p></div></div></div>
+</section>
+<section id="skills" class="section" aria-labelledby="skills-title"><p class="eyebrow">03 / EXPERTISE</p><h2 id="skills-title">Skills</h2>
+<div class="career-list"><article class="career-card"><h3>IT &amp; Business</h3><ul class="skills-list"><li>IT Consulting</li><li>Project Management</li><li>Marketing</li></ul></article><article class="career-card"><h3>Education &amp; People</h3><ul class="skills-list"><li>AI Literacy</li><li>Facilitation</li><li>Coaching</li><li>채용 평가</li><li>문화예술 해설</li></ul></article><article class="career-card"><h3>Development &amp; Learning</h3><ul class="skills-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Git &amp; GitHub</li></ul></article></div></section>
+<section id="certificates" class="section" aria-labelledby="cert-title"><p class="eyebrow">04 / CREDENTIALS</p><h2 id="cert-title">Certificates &amp; Training</h2><p class="muted">전문 자격과 지속적인 배움의 기록</p><div class="two-col credentials"><article class="career-card"><h3>자격 및 전문 인증</h3><ul class="credential-list"><li><time>2025.07.17</time><div><strong>게임놀이지도사</strong><span>한국임상게임놀이협회</span></div></li>
+<li><time>2025.05.24</time><div><strong>채용면접전문가 2급</strong><span>한국전문면접평가인증원</span></div></li>
+<li><time>2025.04.13</time><div><strong>사람인 전문면접관</strong><span>사람인</span></div></li>
+<li><time>2025.01.30</time><div><strong>교육부 디지털 튜터</strong><span>한국과학창의재단</span></div></li>
+<li><time>2023.11.17</time><div><strong>한우리 독서지도사</strong><span>한우리</span></div></li>
+<li><time>2023.10.02</time><div><strong>인증퍼실리테이터</strong><span>타운미팅커뮤니케이션</span></div></li>
+<li><time>2021.12.30</time><div><strong>전문코치 (Korea Associate Coach)</strong><span>한국코치협회</span></div></li>
+<li><time>2019.09.30</time><div><strong>북큐레이터</strong><span>한국북큐레이터협회</span></div></li>
+<li><time>2007.01.30</time><div><strong>Microsoft Office Specialist Master</strong><span>Microsoft</span></div></li>
+</ul></article><article class="career-card"><h3>교육 및 양성과정</h3><ul class="credential-list"><li><time>2026.10.14</time><div><strong>대전 과학해설사 양성 프로그램 기획/실전과정</strong><span>대전관광공사</span></div></li>
+<li><time>2025.12</time><div><strong>박물관에서 글쓰기</strong><span>국립중앙박물관</span></div></li>
+<li><time>2021.09.09</time><div><strong>그림책 토론 리더 양성과정</strong><span>서울시 강서구청</span></div></li>
+</ul></article></div></section>
+<section id="activities" class="section" aria-labelledby="work-title"><p class="eyebrow">05 / SELECTED WORK</p><h2 id="work-title">Professional Projects</h2><p class="muted">교육, 문화예술, 인재 평가 분야의 주요 활동</p>
+<div class="career-list">
+<article class="career-card"><span class="career-category">AI &amp; Education · 2026</span><h3>대전시민대학</h3><p class="role">강사 · 인생앨범 강의</p><p>학습자가 자신의 삶을 돌아보고 이야기를 기록하는 교육 활동</p></article>
+<article class="career-card"><span class="career-category">Art &amp; Culture · 2025–2026</span><h3>국립현대미술관 청주관</h3><p class="role">전문자원봉사 도슨트</p><p>개방수장고 전시 해설 및 관람객 소통</p></article>
+<article class="career-card"><span class="career-category">Museum Education · 2024–2025</span><h3>충남대학교 박물관</h3><p class="role">진로체험강사</p><p>수장고 진로체험 교육</p></article>
+<article class="career-card"><span class="career-category">HR · 2024–2025</span><h3>전문면접관 활동</h3><p class="role">서류 평가 및 채용 면접</p><h4>서류 평가</h4><p>한국남부발전, 기업은행, 국세청, 주택도시보증공사, 한국벤처투자, 한국예탁결제원</p><h4>면접 평가</h4><p>기업은행, 하나은행, 우리카드(디지털/IT), 한전KPS, 예금보험공사</p></article>
+</div></section>
+<section id="projects" class="section" aria-labelledby="projects-title"><p class="eyebrow">06 / DEVELOPMENT</p><h2 id="projects-title">Development Projects</h2><p class="muted">코디세이와 개인 학습을 통해 쌓아가는 개발 프로젝트입니다. GitHub 공개 저장소를 자동으로 불러옵니다.</p>
+<div id="project-filters" class="project-filters" role="group" aria-label="프로젝트 언어 필터"></div>
+<div id="project-status" role="status" aria-live="polite"></div><div id="project-list" class="project-grid"></div>
+<noscript>프로젝트를 보려면 JavaScript를 활성화해주세요.</noscript></section>
+<section id="contact" class="section" aria-labelledby="contact-title"><p class="eyebrow">07 / CONNECT</p><h2 id="contact-title">Contact</h2><div class="two-col contact-layout"><div><h3>새로운 배움과 협업을 환영합니다.</h3><p>AI 및 디지털 교육, 문화예술 교육, 퍼실리테이션, 전문면접 관련 협업에 관심이 있습니다.</p><a class="text-link" href="https://blog.naver.com/lemon_kkachi" target="_blank" rel="noopener noreferrer">네이버 블로그 ↗</a><p class="muted form-note">아래 문의 폼은 학습용 입력값 검증 기능이며 실제 메시지를 전송하지 않습니다.</p></div>
+<form id="contact-form" novalidate><div class="form-group"><label for="name">이름</label><input type="text" id="name" name="name" autocomplete="name" placeholder="이름을 입력하세요" required aria-describedby="name-error"><p class="error-message" id="name-error" aria-live="polite"></p></div><div class="form-group"><label for="email">이메일</label><input type="email" id="email" name="email" autocomplete="email" placeholder="example@email.com" required aria-describedby="email-error"><p class="error-message" id="email-error" aria-live="polite"></p></div><div class="form-group"><label for="message">메시지</label><textarea id="message" name="message" rows="5" placeholder="메시지를 입력하세요" required aria-describedby="message-error"></textarea><p class="error-message" id="message-error" aria-live="polite"></p></div><button type="submit" class="btn">입력 확인 · Validate</button><p id="form-status" role="status" aria-live="polite"></p></form></div></section>
+</main><footer><p class="footer-brand">INSPIRE LAB.</p><p>© 2026 Hyangjoo Shin. All rights reserved.</p><div class="footer-links"><a href="https://github.com/hjooshin" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://blog.naver.com/lemon_kkachi" target="_blank" rel="noopener noreferrer">Blog</a></div></footer><button id="scroll-top" type="button" aria-label="맨 위로 이동">↑</button>
+</body></html>
